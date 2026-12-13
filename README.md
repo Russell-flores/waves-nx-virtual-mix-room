@@ -69,3 +69,4 @@ The plugin reports its latency to the host, so your DAW compensates automaticall
 Waves Nx Virtual Mix Room is a product of Waves Audio Ltd. All trademarks are the property of their respective owners. This page is an independent quick-start guide and is not affiliated with Waves.
 
 <!-- m:634c31ab88 -->
+
